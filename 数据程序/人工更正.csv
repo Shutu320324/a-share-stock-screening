@@ -1,0 +1,5 @@
+股票代码,报告期,字段,更正值,原值,依据,核对人,日期
+603016,2025-09-30,PARENT_NETPROFIT,47811205.54,50126007.61,2025年三季报第9页：接口值为含少数股东损益的合并净利润 https://static.cninfo.com.cn/finalpage/2025-10-29/1224748903.PDF#page=9,GPT核出、Claude复核,2026-12-27
+603016,2025-09-30,DEDUCT_PARENT_NETPROFIT,43341635.42,45656437.49,2025年三季报原文扣非归母净利润 https://static.cninfo.com.cn/finalpage/2025-10-29/1224748903.PDF,GPT核出、Claude复核,2026-12-27
+600282,,除权除息日,2026-12-15,,分红实施公告：12月15日除息每股派0.06元 https://static.cninfo.com.cn/finalpage/2026-12-09/1225714122.PDF,GPT核出、Claude复核,2026-12-27
+000972,,除权除息日,2026-12-14,,破产重整资本公积转增股本除权，12-14开盘参考价由3.58元调为3.41元 https://static.cninfo.com.cn/finalpage/2026-12-12/1225722689.PDF,GPT核出、Claude复核,2026-12-27
